@@ -1,123 +1,14 @@
 <!doctype html>
 <html lang="de">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Ramadan-Kalender und lokale PDF-Ressourcen der BMCAG.">
-  <title>BMCAG | Ressourcen</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
-  <script>
-    window.BMCAG_DATA = {
-      resources: {
-        title: "Ramadan-Kalender 2026",
-        text: "Alle PDF-Dateien sind lokal im Projekt eingebunden und können direkt aus dieser Seite geöffnet werden.",
-        items: [
-          { city: "Aachen", url: "media/2026/02/Aachen.pdf" },
-          { city: "Berlin", url: "media/2026/02/Berlin.pdf" },
-          { city: "Bochum", url: "media/2026/02/Bochum.pdf" },
-          { city: "Bonn", url: "media/2026/02/Bonn.pdf" },
-          { city: "Bremen", url: "media/2026/02/Bremen.pdf" },
-          { city: "Cottbus", url: "media/2026/02/Cottbus.pdf" },
-          { city: "Darmstadt", url: "media/2026/02/Darmstadt.pdf" },
-          { city: "Dortmund", url: "media/2026/02/Dortmund.pdf" },
-          { city: "Duisburg", url: "media/2026/02/Duisburg.pdf" },
-          { city: "Düren", url: "media/2026/02/Duren.pdf" },
-          { city: "Düsseldorf", url: "media/2026/02/Dusseldorf.pdf" },
-          { city: "Essen", url: "media/2026/02/Essen.pdf" },
-          { city: "Frankfurt", url: "media/2026/02/Frankfurt.pdf" },
-          { city: "Friedrichshafen", url: "media/2026/02/Friedrichshafen.pdf" },
-          { city: "Fulda", url: "media/2026/02/Fulda.pdf" },
-          { city: "Gelsenkirchen", url: "media/2026/02/Gelsenkirchen.pdf" },
-          { city: "Gießen", url: "media/2026/02/Giessen.pdf" },
-          { city: "Göttingen", url: "media/2026/02/Gottingen.pdf" },
-          { city: "Hamburg", url: "media/2026/02/Hamburg.pdf" },
-          { city: "Hamm", url: "media/2026/02/Hamm.pdf" },
-          { city: "Kassel", url: "media/2026/02/Kassel.pdf" },
-          { city: "Köln", url: "media/2026/02/Koln.pdf" },
-          { city: "Lippstadt", url: "media/2026/02/Lippstadt.pdf" },
-          { city: "Mülheim an der Ruhr", url: "media/2026/02/Mulheim-An-Der-Ruhr.pdf" },
-          { city: "München", url: "media/2026/02/Munchen.pdf" },
-          { city: "Münster", url: "media/2026/02/Munster.pdf" },
-          { city: "Offenbach", url: "media/2026/02/Offenbach.pdf" },
-          { city: "Paderborn", url: "media/2026/02/Paderborn.pdf" },
-          { city: "Potsdam", url: "media/2026/02/Potsdam.pdf" },
-          { city: "Rostock", url: "media/2026/02/Rostock.pdf" },
-          { city: "Siegen", url: "media/2026/02/Siegen.pdf" },
-          { city: "Soest", url: "media/2026/02/Soest.pdf" },
-          { city: "Stuttgart", url: "media/2026/02/Stuttgart.pdf" },
-          { city: "Wuppertal", url: "media/2026/02/Wuppertal.pdf" }
-        ]
-      }
-    };
-  </script>
-  <script defer src="app.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BMCAG</title>
+<link rel="canonical" href="https://www.bmcag.eu/ressourcen/">
+<meta http-equiv="refresh" content="0; url=https://www.bmcag.eu/ressourcen/">
+<script>location.replace("https://www.bmcag.eu/ressourcen/");</script>
 </head>
 <body>
-  <div class="page-frame">
-    <header class="site-header">
-      <div class="site-header__topline">
-        <a class="brand" href="index.html" aria-label="Zur Startseite">
-          <img class="brand-logo" src="media/logo-header.webp" alt="BMCAG"  loading="eager" decoding="async">
-        </a>
-        <div class="header-art" aria-hidden="true">
-          <img src="media/2025/10/header.webp" alt=""  loading="eager" decoding="async">
-        </div>
-        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menü</button>
-      </div>
-      <nav class="site-nav" id="site-nav" aria-label="Hauptnavigation">
-        <a href="index.html">Start</a>
-        <a href="mission.html">Mission</a>
-        <a href="events.html">Veranstaltungen</a>
-        <a href="services.html">Angebote</a>
-        <a href="team.html">Team</a>
-        <a href="gallery.html">Galerie</a>
-        <a href="partners.html">Partner</a>
-        <a href="resources.html" aria-current="page">Ressourcen</a>
-        <a href="contact.html">Kontakt</a>
-      </nav>
-    </header>
-
-    <main class="subpage-main" id="top">
-      <section class="subpage-hero reveal">
-        <div class="subpage-hero__copy">
-          <a class="back-chip" href="index.html">Zur Startseite</a>
-          <p class="section-label">Ressourcen</p>
-          <h1>Ramadan-Kalender für Städte in Deutschland</h1>
-          <p>Diese Seite dient als zentrale Übersicht für die lokal eingebundenen Ramadan-Kalender im PDF-Format.</p>
-        </div>
-        <figure class="subpage-hero__media">
-          <img src="media/2025/10/b0c7f757d122bafd5186c7b09fccfb60d89ec7e9.webp" alt="BMCAG Ressourcen" loading="eager">
-        </figure>
-      </section>
-
-      <section class="section reveal">
-        <div class="network-panel resources-panel" id="resources">
-          <div class="section-heading compact">
-            <p class="eyebrow">Ressourcen</p>
-            <h2 id="resources-title"></h2>
-            <p class="section-copy" id="resources-text"></p>
-          </div>
-          <div class="resource-toolbar">
-            <label class="resource-search-label" for="resource-search">Stadt suchen</label>
-            <input id="resource-search" class="resource-search" type="search" placeholder="z. B. Berlin oder Essen">
-            <p class="resource-count" id="resource-count" aria-live="polite"></p>
-          </div>
-          <div class="resource-grid" id="resource-grid"></div>
-        </div>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <p class="footer-note">Ramadan-Kalender und PDF-Ressourcen der BMCAG in lokaler Projektversion.</p>
-      <div class="footer-links">
-        <a href="index.html">Start</a>
-        <a href="partners.html">Partner</a>
-        <a href="contact.html">Kontakt</a>
-      </div>
-    </footer>
-  </div>
+<p>Unsere Website ist umgezogen: <a href="https://www.bmcag.eu/ressourcen/">https://www.bmcag.eu/ressourcen/</a></p>
 </body>
 </html>
